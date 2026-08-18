@@ -19,4 +19,5 @@ function Invoke-PythonModule {
 Invoke-PythonModule ruff format .
 Invoke-PythonModule ruff check .
 Invoke-PythonModule pyright
+$env:PYTEST_DISABLE_PLUGIN_AUTOLOAD = "1"
 Invoke-PythonModule pytest
